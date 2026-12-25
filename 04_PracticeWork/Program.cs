@@ -14,30 +14,7 @@ for (int i = 0; i < freezers.Length; i++)
     Console.WriteLine($"Freezer #{i + 1}");
     Console.WriteLine(freezers[i].ToString());
 }
-//ТЕМА: Classes.Properties
-//Завдання 1:
-//Розробити клас «Freezer», який описує морозильну камеру з дотриманням наступних вимог:
-//1.Реалізувати не менше п'яти закритих полів (різних типів), 
-//що представляють основні характеристики класу.
-
-//2. Створити не менше двох статичних полів (різних типів), що представляють 
-//спільні характеристики 
-//об'єктів даного класу.
-//3. Створити статичний конструктор для ініціалізації статичних полів.
-//4. Обов'язковою вимогою є реалізація декількох перевантажених конструкторів, 
-//аргументи яких визначаються студентом,
-//виходячи із специфіки реалізованого класу і
-//так само реалізація конструктора за замовчуванням. 
-//По можливості застосувати делегування конструкторів.
-
-//5. Перевизначити алгоритм методу ToString(),
-//який буде повертати інформацію про об’єкт у вигляді рядка.
-
-//6. Перенести описи всіх методів в інший файл, використовуючи partial class.
-
-//7.Створити масив(не менше 5 елементів) об'єктів створеного класу та показати інформацію по кожному.
-
-class Freezer
+partial class Freezer
 {
     private int capacity;
     private int min_temp;
@@ -65,13 +42,17 @@ class Freezer
         isNoFrost = false;
         price = 0;
     }
-    public Freezer(int capacity):this()
+    
+}
+partial class Freezer
+{
+    public Freezer(int capacity) : this()
     {
         if (capacity < 0) this.capacity = 0;
         else this.capacity = capacity;
-            
+
     }
-    public Freezer(int capacity, int min_temp, int max_temp):this(capacity)
+    public Freezer(int capacity, int min_temp, int max_temp) : this(capacity)
     {
         if (min_temp < 0)
         {
@@ -81,9 +62,9 @@ class Freezer
         {
             this.min_temp = min_temp;
         }
-        if (max_temp < 0) 
-        { 
-        this.max_temp = 0;
+        if (max_temp < 0)
+        {
+            this.max_temp = 0;
         }
         else
         {
@@ -101,11 +82,11 @@ class Freezer
             this.color = color;
         }
     }
-    public Freezer(int capacity, int min_temp, int max_temp, string color,string brand):this(capacity,min_temp,max_temp,color)
+    public Freezer(int capacity, int min_temp, int max_temp, string color, string brand) : this(capacity, min_temp, max_temp, color)
     {
-      
+
         if (String.IsNullOrEmpty(brand) || String.IsNullOrWhiteSpace(brand))
-        { 
+        {
             this.brand = "none";
         }
         else
@@ -117,7 +98,7 @@ class Freezer
     {
         this.isNoFrost = isNoFrost;
     }
-    public Freezer(int capacity, int min_temp, int max_temp, string color, string brand, bool isNoFrost, decimal price) : this(capacity, min_temp, max_temp,color,brand,isNoFrost)
+    public Freezer(int capacity, int min_temp, int max_temp, string color, string brand, bool isNoFrost, decimal price) : this(capacity, min_temp, max_temp, color, brand, isNoFrost)
     {
         if (price < 0)
         {
