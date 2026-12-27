@@ -13,6 +13,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "02_PracticeTask", "02_Pract
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "03_PracticeWork", "03_PracticeWork\03_PracticeWork.csproj", "{F3AE6ECC-B801-4529-AF32-FF6426210D7C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "05_PracticeWork", "05_PracticeWork\05_PracticeWork.csproj", "{0D575B0A-6185-4DB8-9F08-BDEC830AB6DC}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -39,6 +41,10 @@ Global
 		{F3AE6ECC-B801-4529-AF32-FF6426210D7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F3AE6ECC-B801-4529-AF32-FF6426210D7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F3AE6ECC-B801-4529-AF32-FF6426210D7C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0D575B0A-6185-4DB8-9F08-BDEC830AB6DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D575B0A-6185-4DB8-9F08-BDEC830AB6DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D575B0A-6185-4DB8-9F08-BDEC830AB6DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D575B0A-6185-4DB8-9F08-BDEC830AB6DC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
